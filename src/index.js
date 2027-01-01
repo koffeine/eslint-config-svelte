@@ -50,19 +50,27 @@ export default [
 			'svelte/no-add-event-listener': 'error',
 			'svelte/no-at-const-tags': 'error',
 			'svelte/no-at-debug-tags': 'warn',
+			'svelte/no-class-directive': 'error',
+			'svelte/no-event-directive': 'error',
 			'svelte/no-ignored-unsubscribe': 'error',
 			'svelte/no-immutable-reactive-statements': 'off', // legacy
 			'svelte/no-inline-styles': 'off',
 			'svelte/no-inspect': 'warn',
+			'svelte/no-legacy-component-creation': 'error',
+			'svelte/no-legacy-slots': 'error',
 			'svelte/no-reactive-functions': 'off', // legacy
 			'svelte/no-reactive-literals': 'off', // legacy
+			'svelte/no-script-context-module': 'error',
+			'svelte/no-svelte-component': 'error',
 			'svelte/no-svelte-internal': 'error',
+			'svelte/no-svelte-self': 'error',
 			'svelte/no-unnecessary-state-wrap': [ 'error', { allowReassign: false } ],
 			'svelte/no-unused-class-name': 'off',
 			'svelte/no-unused-props': 'off', // requires @typescript-eslint/parser
 			'svelte/no-unused-svelte-ignore': 'error',
 			'svelte/no-useless-children-snippet': 'error',
 			'svelte/no-useless-mustaches': [ 'error', { ignoreIncludesComment: false, ignoreStringEscape: false } ],
+			'svelte/prefer-attachments': 'error',
 			'prefer-const': 'off', 'svelte/prefer-const': [ 'error', { destructuring: 'all', ignoreReadBeforeAssign: false } ], // eslint-disable-line @stylistic/list-style
 			'svelte/prefer-derived-over-derived-by': 'error',
 			'svelte/prefer-destructured-store-props': 'off',

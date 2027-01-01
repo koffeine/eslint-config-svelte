@@ -31,7 +31,7 @@
 		"prepublishOnly": "npm test"
 	},
 	"dependencies": {
-		"eslint-plugin-svelte": "3.25.0"
+		"eslint-plugin-svelte": "3.26.0"
 	},
 	"devDependencies": {
 		"@koffeine/eslint-config": "^50.5.0",

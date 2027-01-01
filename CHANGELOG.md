@@ -8,6 +8,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated eslint-plugin-svelte to 3.26.0
+- Enabled svelte/no-class-directive rule
+- Enabled svelte/no-event-directive rule
+- Enabled svelte/no-legacy-component-creation rule
+- Enabled svelte/no-legacy-slots rule
+- Enabled svelte/no-script-context-module rule
+- Enabled svelte/no-svelte-component rule
+- Enabled svelte/no-svelte-self rule
+- Enabled svelte/prefer-attachments rule
+
 
 ## [7.5.0] - 2026-12-31
 
